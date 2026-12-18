@@ -33,13 +33,6 @@ Diretor da **[Mobility Tech](https://github.com/Mobility-Tec)** — empresa de d
 
 [LinkedIn][linkedin] · [Instagram][instagram] · [Facebook][facebook] · [WhatsApp][whatsapp] · [E-mail](mailto:rualyson@gmail.com)
 
----
-
-### 📊 Estatísticas
-
-<img src="https://github-readme-stats.vercel.app/api?username=rualyson&show_icons=true&count_private=true" alt="Estatísticas do GitHub de Rualyson" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rualyson&layout=compact" alt="Linguagens mais usadas" />
-
 [linkedin]: https://www.linkedin.com/in/rualyson/
 [instagram]: https://www.instagram.com/rualysonc/
 [facebook]: https://www.facebook.com/Rualyson/
