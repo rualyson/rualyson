@@ -2,6 +2,8 @@
 
 Diretor da **[Mobility Tech](https://github.com/Mobility-Tec)** — empresa de desenvolvimento de software em Guarabira-PB, focada em mobilidade elétrica para o Brasil e a América Latina.
 
+🌐 [usemobility.com.br](https://usemobility.com.br) · 📱 [Veja o app com a sua marca](https://usemobility.com.br/mobility-experience) · 📝 [Mobility Insights](https://usemobility.com.br/blog)
+
 ### ⚡ No que estou trabalhando
 
 - **Mobility Recarga** — plataforma SaaS white label de gestão de eletropostos (CSMS): servidor OCPP, roaming OCPI, app de recarga, painel do operador, portal do parceiro e Master Admin multi-tenant.
@@ -9,6 +11,10 @@ Diretor da **[Mobility Tech](https://github.com/Mobility-Tec)** — empresa de d
 - **Frota corporativa** — recarga para empresas com pré e pós-pago, limites por veículo/motorista e App Frota.
 - **Atendimento com IA** — bots de WhatsApp (Evolution API + Chatwoot) integrados a ERPs, com modelos da Anthropic e modelos locais.
 - **IA local** — servidor NVIDIA DGX Spark rodando LLMs (vLLM) para os produtos da empresa.
+
+### 🧰 Open source
+
+- **[ocpp-simulator](https://github.com/rualyson/ocpp-simulator)** — simulador de carregador OCPP 1.6J para testar qualquer CSMS: recarga, ociosidade, falha e início remoto, com relógio acelerado.
 
 ### 🔌 Domínio
 
